@@ -224,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3783-mirror-distance-of-an-integer) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3945-digit-frequency-score) |
 ## Greedy
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3701-compute-alternating-sum](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3701-compute-alternating-sum) |
 | [3838-weighted-word-mapping](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3838-weighted-word-mapping](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3838-weighted-word-mapping) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Bracket Sequences
 |  |
