@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3838-weighted-word-mapping](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3895-count-digit-appearances](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3895-count-digit-appearances) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
@@ -409,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Data Stream
 |  |
 | ------- |
