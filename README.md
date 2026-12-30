@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3668-restore-finishing-order](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3668-restore-finishing-order) |
 | [3842-toggle-light-bulbs](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3941-password-strength](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3941-password-strength) |
 | [3945-digit-frequency-score](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3945-digit-frequency-score) |
 ## Counting
 |  |
@@ -316,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
+| [3941-password-strength](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3941-password-strength) |
 | [3983-subsequence-after-one-replacement](https://github.com/Rakshan786/Leetcode_Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Bracket Sequences
 |  |
